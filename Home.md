@@ -21,7 +21,7 @@ data-service.properties | Settings to configure the data store for RVF domain en
 execution-service.properties | Settings to configure the location of SNOMED CT data used by RVF | /etc/opt/rvf-api/ |
 validation-service.properties | Settings to configure structural tests report location and threshold |  /etc/opt/rvf-api/ |
 
-Sample files for configuring the services can be see found in the config folder.
+Sample files for configuring the services can be see found in the [config](https://github.com/IHTSDO/release-validation-framework/tree/develop/config) folder.
 
 ### Loading SNOMED CT data into RVF
 The RVF provides a convenient feature that allows published releases to be uploaded and stored to a designated 'sct data' folder. During startup, the RVF unzips any published release in this folder and loads it into a database as a known release. 
@@ -32,13 +32,11 @@ The following conventions are used by this feature:
 SnomedCT\_Release\_INT\_20140731.zip | rvf\_int\_20140731 | Created if database named rvf\_int\_20140731 does not exist |
 SnomedCT\_Release\_INT\_20140731.txt | Not processed | Only zip files are processed |
 
-For more details about loading SNOMED CT releases into RVF, please refer to the '[Releases](https://github.com/IHTSDO/release-validation-framework/wiki/Releases-:-Loading-published-SNOMED-CT-content)' wiki page.
+For more details about loading SNOMED CT releases into RVF, please refer to the [Releases](https://github.com/IHTSDO/release-validation-framework/wiki/Releases-:-Loading-published-SNOMED-CT-content) wiki page.
 
 How to use the API
 --------------------
-While more comprehensive documentation is being prepared, you can find examples of how use the API in the test cases 
-included in the API module. If you are not a Java developer and want to access the API from a non Java environment, 
-then refer to the curl tests/examples in the API-Demo module.
+While more comprehensive documentation is being prepared, you can find examples of how use the API in the test cases included in the API module. If you are not a Java developer and want to access the API from a non Java environment, then refer to the curl tests/examples in the [API-Demo module](https://github.com/IHTSDO/release-validation-framework/tree/develop/api-demo).
 
 Testing Instructions
 --------------------
