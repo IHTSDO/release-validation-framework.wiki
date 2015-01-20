@@ -5,9 +5,11 @@ This page explains the SQL conventions used by RVF.
 ### SQL Conventions
 The RVF includes the ability to execute SQL statements as part of an Test. These tests are called SQL tests and have the following characteristics.
 
-Each test can include multiple SQL statements. Each statement has been to separated by ;
+* Each test can include multiple SQL statements. 
+* Each statement has been to separated by ;
+* SQL statements included with a test are executed in the order in which they have been specified in the test. 
 
-SQL statements included with a test are executed in the order in which they have been specified in the test. For example, in the SQL below the create statement is executed before the insert statement.
+For example, in the SQL below the create statement is executed before the insert statement.
 
 ```
 create table if not exists concept_f;
