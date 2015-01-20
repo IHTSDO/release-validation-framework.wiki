@@ -23,15 +23,16 @@ validation-service.properties | Settings to configure structural tests report lo
 
 Sample files for configuring the services can be see found in the config folder.
 
-### Data Folder
-The RVF provides a convenient feature that allows published releases to be uploaded and stored to a designated 'sct data' 
-folder. During startup, the RVF unzips any published release in this folder and loads it into a database as a known release. 
+### Loading SNOMED CT data into RVF
+The RVF provides a convenient feature that allows published releases to be uploaded and stored to a designated 'sct data' folder. During startup, the RVF unzips any published release in this folder and loads it into a database as a known release. 
 The following conventions are used by this feature:
 
 |File name | Schema name generated | Comment |
 |:------------- |:-------------:|:-----|
 SnomedCT\_Release\_INT\_20140731.zip | rvf\_int\_20140731 | Created if database named rvf\_int\_20140731 does not exist |
 SnomedCT\_Release\_INT\_20140731.txt | Not processed | Only zip files are processed |
+
+For more details about loading SNOMED CT releases into RVF, please refer to the '[Releases](https://github.com/IHTSDO/release-validation-framework/wiki/Releases-:-Loading-published-SNOMED-CT-content)' wiki page.
 
 How to use the API
 --------------------
